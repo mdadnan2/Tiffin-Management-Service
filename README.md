@@ -1,257 +1,298 @@
-# 🍱 Tiffin Management System
+# Tiffin Management System
+
+A full-stack meal and tiffin management application that helps users schedule meals, manage meal consumption, track spending, and view analytics. It includes separate user and admin experiences.
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel)](https://tiffin360.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/mdadnan2/tiffin-management-service)
 [![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)](https://nestjs.com/)
 [![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)](https://www.prisma.io/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 
-> A production-ready full-stack meal management application with enterprise-grade architecture, authentication, and real-time analytics.
+## Live Application
 
----
+- **Live Demo:** https://tiffin360.vercel.app/
+- **API Documentation:** https://tiffin-management-system-4uoa.onrender.com/api/docs#/
 
-## 🌐 Live Application
+## Application Screenshots
 
-### 🚀 [**Try Live Demo →**](https://tiffin360.vercel.app/)
+### Login
+![Tiffin Management Login](./screenshots/login.png)
 
-**API Documentation:** [Swagger UI](https://tiffin-management-system-4uoa.onrender.com/api/docs#/)
+### Registration
+![Tiffin Management Registration](./screenshots/register-page.png)
 
-**Demo Credentials:**
-```
-👤 User Account
-   Email: demo@tiffin.com
-   Password: demo123
+### User Dashboard
+![Tiffin Management Dashboard](./screenshots/dashboard.png)
 
-👑 Admin Account
-   Email: admin@tiffin.com
-   Password: demo123
-```
+### Meal Management
+![Tiffin Management Meal Scheduling](./screenshots/meal-management.png)
 
-**Features to Explore:**
-- 📊 Real-time dashboard with meal analytics
-- 🍽️ Meal scheduling with bulk operations
-- 📅 Interactive calendar view
-- 💰 Dynamic pricing management
-- 📱 Fully responsive mobile design
-- 👥 Admin panel with user statistics
+### Analytics Dashboard
+![Tiffin Management Analytics](./screenshots/analytics.png)
 
----
+### Admin Dashboard
+![Tiffin Management Admin Dashboard](./screenshots/admin-dashboard.png)
 
-## 📸 Screenshots
+## Key Features
 
-### Login Page
-![Login](./screenshots/login_page.png)
+### Authentication and Access Control
+- JWT-based authentication with access and refresh tokens.
+- Password hashing using bcrypt.
+- Role-based access for USER and ADMIN.
+- Protected routes and authentication guards.
 
-### Register Page
-![Register](./screenshots/register_page.png)
+### Meal Management
+- Create, update, and cancel meal records.
+- Schedule meals for individual or multiple days.
+- Select dates and meal types.
+- Support for breakfast, lunch, dinner, and custom meals.
+- Add notes and special instructions.
+- Filter meals by date and scheduling preferences.
 
-### Dashboard
-![Dashboard](./screenshots/dashboard_page.png)
+### Dashboard and Analytics
+- User dashboard with meal consumption statistics.
+- Monthly and weekly spending summaries.
+- Meal-type distribution.
+- Average meal cost and total spending.
+- Calendar-based meal overview.
 
----
+### Dynamic Pricing
+- Per-user meal pricing.
+- Price history tracking.
+- Meal cost calculation.
+- Spending summaries.
 
-## ✨ Key Features
+### Admin Dashboard
+- View registered users.
+- Monitor meal statistics.
+- View user-level meal summaries.
+- Review total meals and revenue statistics.
 
-### 🔐 Authentication & Security
-- JWT-based authentication with access & refresh tokens
-- Bcrypt password hashing (10 rounds)
-- Role-based access control (USER, ADMIN)
-- Protected routes with guards
-- Secure session management
+### User Interface
+- Responsive application interface.
+- Dark mode support.
+- Interactive calendar.
+- Framer Motion animations.
+- Toast notifications and loading states.
 
-### 🍽️ Meal Management
-- Create, update, and cancel meals
-- Bulk scheduling with date range selection
-- Day-specific filtering (skip weekends, select specific days)
-- Meal type categorization (Breakfast, Lunch, Dinner, Custom)
-- Real-time price locking at meal creation
-- Notes and special instructions
-
-### 📊 Analytics & Insights
-- Real-time dashboard with meal statistics
-- Monthly and weekly breakdowns
-- Meal type distribution charts
-- Spending analytics
-- Calendar view with visual indicators
-- Admin panel with user statistics
-
-### 💰 Dynamic Pricing
-- Per-user customizable meal prices
-- Price history tracking
-- Automatic price calculation
-- Total spending summaries
-
-### 📱 Modern UI/UX
-- Fully responsive mobile-first design
-- Smooth animations with Framer Motion
-- Dark mode support
-- Interactive calendar with color-coded indicators
-- Toast notifications for user feedback
-- Loading states and error handling
-
----
-
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Backend
-- **Framework:** NestJS (Node.js)
-- **Language:** TypeScript
-- **ORM:** Prisma
-- **Database:** PostgreSQL 15
-- **Authentication:** JWT + Passport
-- **Validation:** class-validator, class-transformer
-- **API Documentation:** Swagger/OpenAPI
+| Technology | Purpose |
+|---|---|
+| Node.js | JavaScript runtime |
+| NestJS 10 | Backend framework |
+| TypeScript | Programming language |
+| Prisma 5 | ORM |
+| PostgreSQL | Relational database |
+| Passport and JWT | Authentication |
+| bcryptjs | Password hashing |
+| class-validator | Request validation |
+| Swagger | API documentation |
 
 ### Frontend
-- **Framework:** Next.js 14 (App Router)
-- **Language:** TypeScript
-- **Styling:** Tailwind CSS
-- **UI Components:** shadcn/ui
-- **Animations:** Framer Motion
-- **State Management:** React Hooks
-- **HTTP Client:** Axios
+| Technology | Purpose |
+|---|---|
+| Next.js 14 | React framework |
+| React 18 | UI library |
+| TypeScript | Programming language |
+| Tailwind CSS | Styling |
+| Axios | HTTP requests |
+| Framer Motion | Animations |
+| Recharts | Data visualization |
+| Lucide React | Icons |
+| Sonner | Toast notifications |
 
-### DevOps & Deployment
-- **Frontend Hosting:** Vercel
-- **Backend Hosting:** Render
-- **Database:** Neon PostgreSQL
-- **Version Control:** Git/GitHub
-- **CI/CD:** Vercel Auto-Deploy
+### Deployment and Tools
+- Vercel – Frontend hosting
+- Render – Backend hosting
+- Neon PostgreSQL – Database hosting
+- Git and GitHub – Version control
 
----
+## Application Architecture
 
-## 🚀 Quick Start
+The application is organized into separate frontend and backend projects.
 
-### Prerequisites
-- Node.js 18+ (LTS recommended)
-- PostgreSQL 15+
-- npm or yarn
-
-### Local Development Setup
-
-1. **Clone the repository**
-```bash
-git clone https://github.com/mdadnan2/tiffin-management-service.git
-cd tiffin-management-service
+```text
+Tiffin-Management-Service/
+├── backend/
+│   ├── src/
+│   ├── prisma/
+│   └── package.json
+│
+├── frontend/
+│   ├── app/
+│   ├── components/
+│   └── package.json
+│
+├── screenshots/
+│   ├── login.png
+│   ├── register-page.png
+│   ├── dashboard.png
+│   ├── meal-management.png
+│   ├── analytics.png
+│   └── admin-dashboard.png
+│
+├── docker-compose.yml
+├── render.yaml
+└── README.md
 ```
 
-2. **Setup Backend**
+## API Documentation
+
+Interactive API documentation is available through Swagger:
+
+[Open Tiffin Management API Documentation](https://tiffin-management-system-4uoa.onrender.com/api/docs#/)
+
+### Main API Endpoints
+
+#### Authentication
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/auth/register` | Register a user |
+| POST | `/auth/login` | Authenticate a user |
+| POST | `/auth/refresh` | Refresh access token |
+| GET | `/auth/me` | Get current user |
+
+#### Meals
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/meals` | Create a meal |
+| POST | `/meals/bulk` | Schedule multiple meals |
+| GET | `/meals` | Retrieve meals |
+| GET | `/meals/calendar` | Retrieve calendar data |
+| PATCH | `/meals/:id` | Update a meal |
+| DELETE | `/meals/:id` | Cancel a meal |
+
+#### Dashboard
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/dashboard` | User dashboard |
+| GET | `/dashboard/monthly` | Monthly statistics |
+| GET | `/dashboard/weekly` | Weekly statistics |
+
+#### Admin
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/admin/users` | List users |
+| GET | `/admin/users/:id/summary` | View user summary |
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18 or later
+- PostgreSQL
+- npm
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/mdadnan2/Tiffin-Management-Service.git
+cd Tiffin-Management-Service
+```
+
+### 2. Configure the Backend
+
 ```bash
 cd backend
 npm install
-cp .env.example .env
-# Edit .env with your database credentials
+```
+
+Create a `.env` file using the repository's environment configuration example and configure the required database and authentication variables.
+
+Run database migrations and seed data:
+
+```bash
 npm run migrate
 npm run seed
+```
+
+Start the backend development server:
+
+```bash
 npm run start:dev
 ```
 
-3. **Setup Frontend**
+### 3. Configure the Frontend
+
+Open another terminal:
+
 ```bash
 cd frontend
 npm install
-cp .env.example .env.local
-# Edit .env.local with backend URL
+```
+
+Create `.env.local` using the frontend environment configuration example and configure the backend API URL.
+
+Start the frontend:
+
+```bash
 npm run dev
 ```
 
-4. **Access the application**
+### 4. Open the Application
+
 - Frontend: http://localhost:3000
-- Backend API: http://localhost:3001
-- Swagger Docs: http://localhost:3001/api/docs
+- Backend: http://localhost:3001
+- Swagger: http://localhost:3001/api/docs
 
----
+## Available Scripts
 
-## 📚 API Documentation
+### Backend
 
-**Live Swagger UI:** [https://tiffin-management-system-4uoa.onrender.com/api/docs#/](https://tiffin-management-system-4uoa.onrender.com/api/docs#/)
+| Command | Description |
+|---|---|
+| `npm run start:dev` | Start development server |
+| `npm run build` | Build backend |
+| `npm run start:prod` | Start production build |
+| `npm run migrate` | Run Prisma migrations |
+| `npm run seed` | Seed database |
+| `npm test` | Run unit tests |
+| `npm run test:e2e` | Run end-to-end tests |
+| `npm run prisma:studio` | Open Prisma Studio |
 
-**Note:** First request may take 50+ seconds due to Render's free tier cold start.
+### Frontend
 
-### Key Endpoints
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Build frontend |
+| `npm run start` | Start production server |
+| `npm run lint` | Run Next.js lint |
 
-#### Authentication
-- `POST /auth/register` - Register new user
-- `POST /auth/login` - Login user
-- `POST /auth/refresh` - Refresh access token
-- `GET /auth/me` - Get current user
+## Security
 
-#### Meals
-- `POST /meals` - Create meal
-- `POST /meals/bulk` - Bulk create meals
-- `GET /meals` - List meals
-- `GET /meals/calendar` - Calendar view
-- `PATCH /meals/:id` - Update meal
-- `DELETE /meals/:id` - Cancel meal
+- JWT-based authentication.
+- Password hashing.
+- Role-based authorization.
+- Protected backend routes.
+- Request validation.
+- Prisma ORM for database access.
 
-#### Dashboard
-- `GET /dashboard` - User dashboard
-- `GET /dashboard/monthly` - Monthly stats
-- `GET /dashboard/weekly` - Weekly stats
+## Deployment
 
-#### Admin (Admin only)
-- `GET /admin/users` - List all users
-- `GET /admin/users/:id/summary` - User summary
+The application is deployed using:
 
----
+- **Frontend:** Vercel
+- **Backend:** Render
+- **Database:** Neon PostgreSQL
 
-## 🛡️ Security Features
+The repository also includes deployment configuration and Docker Compose setup for development and deployment workflows.
 
-- 🔒 Bcrypt password hashing (10 rounds)
-- 🎫 JWT authentication with refresh tokens
-- 🚪 Role-based access control (RBAC)
-- ✅ Input validation on all endpoints
-- 🛡️ SQL injection prevention via Prisma ORM
-- 🔐 Protected routes with authentication guards
-- ⏱️ Token expiration (15min access, 7 days refresh)
-
----
-
-## 🎯 Project Highlights
-
-### Architecture
-- ✅ Clean modular architecture
-- ✅ Separation of concerns (Controller → Service → Repository)
-- ✅ Dependency injection pattern
-- ✅ Ready for microservices evolution
-
-### Code Quality
-- ✅ TypeScript for type safety
-- ✅ ESLint + Prettier for code formatting
-- ✅ DTO validation with class-validator
-- ✅ Global exception handling
-
-### User Experience
-- ✅ Responsive mobile-first design
-- ✅ Smooth animations and transitions
-- ✅ Real-time feedback with toast notifications
-- ✅ Loading states and error handling
-- ✅ Dark mode support
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-## 📞 Contact
+## Author
 
 **Mohammad Adnan**
 
-- 📧 Email: [adnanmd2410@gmail.com](mailto:adnanmd2410@gmail.com)
-- 💼 LinkedIn: [mohammadadnan01](https://linkedin.com/in/mohammadadnan01)
-- 👨‍💻 GitHub: [mdadnan2](https://github.com/mdadnan2)
-- 📱 Phone: +91 9356576610
-- 📍 Location: Pune, Maharashtra, India
+- GitHub: https://github.com/mdadnan2
+- LinkedIn: https://www.linkedin.com/in/mohammadadnan01/
+- Portfolio: https://www.mdadnan.site/
 
 ---
 
-⭐ **If you found this project inspiring, please give it a star!**
-
----
-
-**Made with ❤️ by Mohammad Adnan**
+**Tiffin Management System** — Full-stack meal scheduling, management, and analytics application.
